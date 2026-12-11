@@ -13,6 +13,7 @@ const schedule: Schedule = {
 		'Gabrielle Stoughton',
 		'Amelia Munger',
 		'Heather Fick',
+		'Julia Larson',
 	],
 	schedule: [
 		{
@@ -61,7 +62,6 @@ const schedule: Schedule = {
 							'Rocco Williamson',
 							'Tyler Quinn',
 							'Hayden Stanislas',
-							'Julia Larson',
 							'Caleb Munger',
 							'Ethan Stoughton',
 							'Gavin Stoughton',
@@ -121,7 +121,6 @@ const schedule: Schedule = {
 							'Sonia Williamson',
 							'Lexi Boardman',
 							'Grace Boardman',
-							'Julia Larson',
 							'Caleb Munger',
 							'Gavin Stoughton',
 							'Cheryl Zeigler',
@@ -175,10 +174,10 @@ const schedule: Schedule = {
 					roles: {
 						Director: ['Keith McClymonds'],
 						'Store Facilitator': ['Niki McClymonds'],
-						'Store Clerk': ['Cailey Appenzeller', 'Julia Larson', 'Lexi Boardman', 'Ethan Stoughton', 'Cheryl Zeigler'],
-						'Store Helper': ['Jimmy Williamson', 'Sonia Williamson', 'Simon Parker', 'Rocco Williamson', 'Grace Boardman'],
+						'Store Clerk': ['Cailey Appenzeller', 'Lexi Boardman', 'Ethan Stoughton', 'Cheryl Zeigler', 'Grace Boardman', 'Nick Smith'],
+						'Store Helper': ['Jimmy Williamson', 'Sonia Williamson', 'Simon Parker', 'Rocco Williamson'],
 						'Filler Games Leader': ['Andrew Hale'],
-						'Filler Games Helper': ['Baxter Williamson', 'Nick Smith', 'Josh Larson', 'Caleb Munger', 'Gavin Stoughton'],
+						'Filler Games Helper': ['Baxter Williamson', 'Josh Larson', 'Caleb Munger', 'Gavin Stoughton'],
 					},
 				},
 				{
@@ -226,10 +225,10 @@ const schedule: Schedule = {
 					roles: {
 						Director: ['Keith McClymonds'],
 						'Store Facilitator': ['Niki McClymonds'],
-						'Store Clerk': ['Cailey Appenzeller', 'Julia Larson', 'Lexi Boardman', 'Ethan Stoughton', 'Cheryl Zeigler'],
+						'Store Clerk': ['Cailey Appenzeller', 'Lexi Boardman', 'Ethan Stoughton', 'Cheryl Zeigler', 'Grace Boardman', 'Nick Smith'],
 						'Store Helper': ['Josh Porter', 'Tyler Quinn', 'Hayden Stanislas'],
 						'Filler Games Leader': ['Andrew Hale'],
-						'Filler Games Helper': ['Baxter Williamson', 'Nick Smith', 'Josh Larson', 'Caleb Munger', 'Gavin Stoughton'],
+						'Filler Games Helper': ['Baxter Williamson', 'Josh Larson', 'Caleb Munger', 'Gavin Stoughton'],
 					},
 				},
 				{
@@ -243,7 +242,6 @@ const schedule: Schedule = {
 							'Jimmy Williamson',
 							'Simon Parker',
 							'Rocco Williamson',
-							'Grace Boardman',
 						],
 					},
 				},
@@ -290,7 +288,6 @@ const schedule: Schedule = {
 						'Check-Out': ['Chelsea Hale', 'Sara Fox'],
 						Director: ['Andrew Hale'],
 						'Leader - Closing Assembly': [
-							'Julia Larson',
 							'Niki McClymonds',
 							'Keith McClymonds',
 							'Sonia Williamson',
