@@ -1,4 +1,5 @@
 export const people = [
+	'Cailey Appenzeller',
 	'Chris Butler',
 	'Jared Fullerton',
 	'Lydia Johnson',
@@ -21,6 +22,7 @@ export const people = [
 	'Nick Smith',
 	'Hayden Stanislas',
 	'David Lugo',
+	'Naomi Lugo',
 	'Julia Larson',
 	'CJ North',
 	'Caleb Munger',
